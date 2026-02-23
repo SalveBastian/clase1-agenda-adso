@@ -1,6 +1,6 @@
 import './App.css'
 
 export default function App() { const fecha = new Date().toLocaleString();
- return ( <main> <h1>"Hola, soy Andres Alvarez  - Aprendiz ADSO".</h1> <h2>{fecha}</h2> 
+ return ( <main> <h1>"Hola, soy Sebastian Monsalve  - Aprendiz ADSO".</h1> <h2>{fecha}</h2> 
  
- <p>*"Estoy empezando con React y la verdad me tiene muy emocionado. Me gustaría entender cómo funcionan los componentes, jugar con los hooks y, poco a poco, sentirme capaz de construir mis propias aplicaciones desde cero."*</p></main> )}
+ <p>*"Siempre quise entender cómo se construyen las interfaces que uno ve todos los días, y React parece el camino perfecto para lograrlo. En esta etapa quiero aprender a mi ritmo, cometer errores y, sobre todo, disfrutar el proceso."*</p></main> )}
